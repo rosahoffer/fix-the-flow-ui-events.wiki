@@ -61,10 +61,11 @@ Een AddEventListener toegevoegd en een keyframe “from” en “to” te gebrui
 
 ***
 
+![5button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812504-7f9ea0cc-f00a-4904-a6ff-a8ee4b9a1cc5.png)
+
 **Beschrijving**
 
 De button moet bij een hover veranderen in het getal 5.
-
 
 **Uitleg**
 
@@ -74,6 +75,8 @@ Een :before en :hover gebruikt, bij de before de content op 5 gezet en bij de ho
 ### Button 6 Fix
 
 ***
+
+![6button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812604-de6d69f8-9b6b-4be8-ab43-dd2c930ebb5c.png)
 
 **Beschrijving**
 
@@ -88,6 +91,8 @@ Met @keyframes transform waarden toegevoegd in 0%, 25%, 50%, 75% en 100%.
 
 ***
 
+![7button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812670-cb86191a-c279-46d2-b9bc-4ad9c7b6a5ae.png)
+
 **Beschrijving**
 
 Bij een hover moet er een border tevoorschijn komen.
@@ -100,6 +105,8 @@ In CSS met before en afters pixels gegeven aan de border en een kleine transitio
 ### Button 8 Flow
 
 ***
+
+![8button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812718-d0f5333e-a2f5-4ccd-9427-e17fc09af9c3.png)
 
 **Beschrijving**
 
@@ -114,6 +121,8 @@ De achtergrond paars kleuren en content op geen waarde bij de after. En een tran
 
 ***
 
+![9button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812744-f0667077-d6de-43d6-a92c-8b5fd10ce5d5.png)
+
 **Beschrijving**
 
 Bij een click-functie moet de button 5 x vergroten en springen.
@@ -126,6 +135,8 @@ Met @keyframes van 0%, %50% en 100% laten scalen.
 ### Button 10 Interface
 
 ***
+
+![10button-ui-events-schets](https://user-images.githubusercontent.com/112861375/214812771-025a459e-3ae7-48f8-bc05-7309703740ad.png)
 
 **Beschrijving**
 
